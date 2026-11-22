@@ -7,9 +7,6 @@
 # b=int(input("Enter a number: "))
 # print("The sum of two numbers is: ", a+b)
 
-
-
-
 # Area and perimeter of rectangle
 
 # L = int(input("Enter a number: "))
