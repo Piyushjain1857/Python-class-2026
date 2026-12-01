@@ -28,6 +28,7 @@ else:
         print(a, end=" ")
         a, b = b, a + b
 
+
 # with recursion
 def fibonacci(n):
     if n <= 0:
