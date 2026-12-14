@@ -1,2 +1,3 @@
 pd.Series()-Create Series|pd.DataFrame()-Create DataFrame|pd.date_range()-Generate dates|pd.Index()-Create index|pd.read_csv()-Read CSV file|pd.read_excel()-Read Excel file|pd.read_json()-Read JSON file
 
+fgf
